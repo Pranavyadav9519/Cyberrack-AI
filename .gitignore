@@ -1,0 +1,20 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+venv/
+
+# Models and checkpoints
+models/
+
+# Editor directories and files
+.vscode/
+*.swp
+
+# Python packaging
+dist/
+build/
+*.egg-info/
